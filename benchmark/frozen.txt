@@ -1,0 +1,32 @@
+E PA|Final policy: CGPA of 7.25 or higher|Dev CGPA 7.25
+I PA|Final policy: CGPA must exceed 7|CGPA: 7.00
+I PA|Policy: minimum CGPA 7.0000000000000001|Dev CGPA 7.0
+E PAB|Rules: CGPA ≥ 7.4, active backlogs must be nil|Grade sheet CGPA = 7.40|No pending arrears
+E PA|Final policy: no standing arrears|Dev is backlog-free
+I PA|Official cutoff: at least 75% attendance|Attendance recorded as 74.99%
+E PA|Eligibility criteria: 7.5 CGPA, no active backlogs|CGPA 8.1 / 10, active backlogs: none
+E PA|Vega drive final policy: CGPA 7|Dev CGPA 8|Orion drive final policy: CGPA 9
+E PA|Rules: CGPA >= 7|Dev's CGPA is 7.6|Riya's CGPA is 6.3
+U P|Policy: CGPA 7|Student: Rohan, CGPA 9
+I PB|Policy: minimum CGPA 8|Dev CGPA 8.4|Registrar correction: CGPA should read 7.8 instead of 8.4
+E PB|Policy: CGPA ≥ 7|CGPA 6.3|Official rectification: CGPA updated to 7.2
+U PBC|Policy: CGPA ≥ 7|CGPA 6.3|Official correction: CGPA 7.1|Official correction: CGPA 7.4
+U PA|Final policy: CGPA 8|Final policy: CGPA 7|CGPA 7.9
+U P|Policy: CGPA 7 and no backlogs|CGPA 7.2
+I PA PB|Final rules: CGPA >= 7 and no backlogs|Dev CGPA 6|Active backlogs 2
+I PB|Policy: CGPA 7, attendance >= 80%|CGPA 8|Attendance 79%|CGPA 6
+E PA|Final policy: CGPA 7|CGPA 8|Student group message: CGPA 5|Draft requirements: CGPA 9
+E PA|Final policy supersedes draft: CGPA 7|CGPA 7.2|Draft policy: CGPA 8
+E PB|Policy: CGPA 7 and attendance >= 80%|CGPA 8|CGPA 8, attendance 90%|Attendance 90%
+U P|Policy: CGPA 7, graduation year 2028|CGPA 9|Graduation year pending
+I PA|Final policy: up to 1 active backlog|Dev has 2 active backlogs
+E PA|Final policy: minimum CGPA 7; maximum 1 backlog|CGPA 7; 1 backlog
+I PA|Policy: attendance strictly above 75%|Attendance 75%
+E PA|Vega drive rules: minimum CGPA 6.75|Candidate: Dev, CGPA 6.75|Candidate: Sana, CGPA 8
+I PB|Policy: minimum CGPA 7.5|CGPA 8|Official correction: CGPA changed from 8 to 7.49
+U P|Final policy: CGPA 7 and zero current backlogs|CGPA 7.5|WhatsApp: backlogs 0
+E PA|Policy: attendance at least 80%|Dev attendance is 80%|Orion drive rules: attendance >= 90%
+I PA|Policy: CGPA above 6.99|CGPA 6.99
+E PAB|Policy: minimum CGPA 7 and no live backlogs|Dev CGPA 9|Dev has cleared all backlogs
+U PAB|Rules: CGPA >= 7.1|Registrar CGPA 7.11|Registrar CGPA 7.12
+I PA PB|Final criteria: minimum CGPA 8, attendance >= 85%|CGPA 7.99|Attendance 84.5%

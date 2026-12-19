@@ -1,0 +1,1767 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23263770%27/%3E%3Cpath d=%27M5 12l11-6 11 6-11 6zM5 18l11 6 11-6%27 fill=%27%23b7ffb1%27 stroke=%27%23b7ffb1%27 stroke-width=%272%27/%3E%3C/svg%3E"
+  /><title>Context War · Placement desk</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    :root {
+      --ink: #172440;
+      --sub: #52637c;
+      --edge: #d7dfea;
+      --blue: #304cc4;
+      --mint: #96f6da;
+    }
+    body {
+      margin: 0;
+      background: #f2f5fa;
+      color: var(--ink);
+      font:
+        16px/1.46 system-ui,
+        sans-serif;
+    }
+    main {
+      max-width: 1260px;
+      margin: auto;
+      padding: 0 clamp(16px, 4vw, 58px) 24px;
+    }
+    header,
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    header {
+      border-bottom: 1px solid #cdd7e6;
+      padding: 21px 0;
+      color: var(--sub);
+    }
+    strong {
+      font-size: 22px;
+      letter-spacing: -1px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    strong:before {
+      content: "";
+      width: 25px;
+      height: 19px;
+      background: var(--blue);
+      transform: skewY(-19deg);
+      border-radius: 4px;
+      box-shadow:
+        4px 4px 0 #9cb1ff,
+        8px 8px 0 #1c2b50;
+      margin-right: 5px;
+    }
+    small,
+    code,
+    b,
+    #ids button {
+      font:
+        600 12px/1.4 ui-monospace,
+        monospace;
+      letter-spacing: 0.045em;
+    }
+    small {
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font: 650 clamp(31px, 4vw, 50px)/1.08 system-ui;
+      letter-spacing: -0.055em;
+      margin: 34px 0 24px;
+      overflow-wrap: anywhere;
+    }
+    button,
+    select,
+    textarea {
+      font: inherit;
+      font-size: 15px;
+      padding: 12px 16px;
+      border: 1px solid #b9c6d9;
+      color: inherit;
+      background: white;
+      border-radius: 10px;
+      max-width: 100%;
+      min-width: 0;
+    }
+    button,
+    select,
+    input,
+    label,
+    summary {
+      cursor: pointer;
+    }
+    select {
+      flex: 1;
+      font-weight: 600;
+    }
+    button {
+      font-weight: 600;
+    }
+    #edit,
+    #run {
+      background: #233769;
+      color: white;
+      border-color: transparent;
+    }
+    #edit:hover,
+    #run:hover {
+      background: var(--blue);
+    }
+    :focus-visible,
+    article:focus {
+      outline: 3px solid #375af8;
+      outline-offset: 3px;
+    }
+    textarea {
+      width: 100%;
+      font: 14px monospace;
+      height: 260px;
+      margin: 12px 0;
+    }
+    #error {
+      color: #ab2e19;
+    }
+    #error:empty {
+      display: none;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+      gap: clamp(20px, 3vw, 38px);
+      margin-top: 28px;
+      align-items: start;
+    }
+    aside,
+    div,
+    article,
+    section {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    section,
+    article {
+      background: white;
+      border: 1px solid var(--edge);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 3px #263f6a05;
+    }
+    .scene {
+      perspective: 1100px;
+      margin: 0 3px 34px;
+      isolation: isolate;
+    }
+    .hero {
+      position: relative;
+      transform-style: preserve-3d;
+      transform: rotateX(var(--rx, 1deg)) rotateY(var(--ry, -1deg));
+      transition: transform 0.22s ease-out;
+      border: 1px solid #40568e;
+      padding: clamp(21px, 2.3vw, 32px);
+      border-radius: 21px;
+      background:
+        radial-gradient(ellipse at 98% 0%, #394ca4, transparent 63%),
+        linear-gradient(135deg, #192f58, #101d3f);
+      color: white;
+      box-shadow: 0 16px 32px #20325f30;
+    }
+    .hero:before,
+    .hero:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border: 1px solid #9badf0;
+      border-radius: inherit;
+      pointer-events: none;
+    }
+    .hero:before {
+      background: #607ae5;
+      transform: translate3d(0, 12px, -24px);
+    }
+    .hero:after {
+      background: #b4c5ff;
+      transform: translate3d(0, 24px, -48px);
+      box-shadow: 0 12px 24px #192d531a;
+    }
+    .hero small {
+      color: #d2dfff;
+      display: block;
+      padding-right: 87px;
+    }
+    h2 {
+      font-size: clamp(31px, 3.15vw, 45px);
+      letter-spacing: -0.055em;
+      line-height: 1.06;
+      margin: 17px 0 12px;
+      max-width: calc(100% - 84px);
+      transform: translateZ(10px);
+    }
+    p {
+      margin: 8px 0 0;
+    }
+    #reason {
+      color: #ebf1ff;
+      max-width: 90%;
+      font-size: 15px;
+    }
+    .sheets {
+      position: absolute;
+      top: 42px;
+      right: 38px;
+      width: 50px;
+      height: 60px;
+      transform: rotateX(52deg) rotateZ(35deg);
+      transform-style: preserve-3d;
+      pointer-events: none;
+    }
+    .sheets i {
+      position: absolute;
+      inset: 0;
+      border-radius: 7px;
+      border: 1px solid #dae6ff;
+      background: #5e82eb;
+      box-shadow:
+        2px 4px 0 #23377a,
+        6px 10px 18px #0c143746;
+    }
+    .sheets i:nth-child(2) {
+      transform: translateZ(14px);
+      background: #afc6ff;
+    }
+    .sheets i:last-child {
+      transform: translateZ(28px);
+      background: #f3fcff;
+      box-shadow:
+        2px 4px 0 #9bb5ec,
+        5px 10px 14px #10255760;
+    }
+    .sheets i:last-child:before {
+      content: "";
+      position: absolute;
+      top: 11px;
+      left: 9px;
+      width: 28px;
+      height: 4px;
+      border-radius: 4px;
+      background: #304cc4;
+      box-shadow:
+        0 10px 0 #98afe4,
+        0 20px 0 #98afe4;
+    }
+    .sheets i:last-child:after {
+      content: "";
+      position: absolute;
+      bottom: -7px;
+      right: -7px;
+      width: 21px;
+      height: 21px;
+      border-radius: 50%;
+      background: var(--tone, var(--mint));
+      border: 3px solid #213373;
+    }
+    #ids {
+      margin-top: 20px;
+      padding-top: 17px;
+      border-top: 1px solid #ffffff38;
+      display: flex;
+      gap: 9px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    #ids:before {
+      content: "CITED";
+      font: 600 11px monospace;
+      letter-spacing: 0.1em;
+      color: #cedbfb;
+      margin-right: 3px;
+    }
+    #ids button {
+      background: #f4f7ff;
+      color: #182c57;
+      border: 0;
+      padding: 8px 11px;
+      box-shadow: 0 3px 0 #8899bf;
+      border-radius: 7px;
+      overflow-wrap: anywhere;
+    }
+    #ids button:hover {
+      background: var(--mint);
+    }
+    #ids button:focus-visible {
+      outline-color: #ffdf82;
+    }
+    h3 {
+      margin: 0;
+      font-size: 18px;
+      letter-spacing: -0.03em;
+    }
+    .check {
+      margin-top: 13px;
+      padding-top: 13px;
+      border-top: 1px solid #e1e7ef;
+      text-transform: capitalize;
+      font-variant-numeric: tabular-nums;
+    }
+    b {
+      color: #693f08;
+      background: #fff0c9;
+      border-radius: 6px;
+      padding: 4px 9px;
+    }
+    b.pass {
+      background: #daf7ee;
+      color: #096351;
+    }
+    b.fail {
+      background: #ffe5df;
+      color: #992b21;
+    }
+    pre {
+      white-space: pre-wrap;
+      font-size: 13px;
+    }
+    summary {
+      font-weight: 600;
+      color: var(--blue);
+    }
+    #list {
+      max-height: 74vh;
+      overflow: auto;
+      padding: 6px;
+      scroll-padding: 12px;
+      margin: -6px;
+    }
+    article {
+      border-radius: 13px;
+      margin-bottom: 11px;
+      padding: 16px 18px;
+      scroll-margin: 10px;
+    }
+    article small {
+      color: var(--sub);
+      font-size: 11px;
+    }
+    article.hit {
+      border-color: #a4b7fd;
+      background: #fff;
+      box-shadow:
+        inset 4px 0 #4766db,
+        0 4px 9px #20337109;
+    }
+    article.hit small {
+      color: #2845b2;
+    }
+    code {
+      display: inline-block;
+      background: #edf1f7;
+      color: #445572;
+      border-radius: 6px;
+      padding: 5px 9px;
+    }
+    .hit code {
+      color: #243da2;
+      background: #e5ebff;
+    }
+    article:focus {
+      background: #f8faff;
+    }
+    label {
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    footer {
+      margin: 23px 0 0;
+      color: var(--sub);
+      font-size: 13px;
+    }
+    @media (max-width: 920px) {
+      header small:nth-child(2) {
+        display: none;
+      }
+      .grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      }
+    }
+    @media (max-width: 760px) {
+      .grid {
+        grid-template-columns: 100%;
+        margin-top: 21px;
+        gap: 12px;
+      }
+      header {
+        padding: 16px 0;
+      }
+      #list {
+        max-height: none;
+      }
+      h1 {
+        margin: 24px 0 18px;
+      }
+      button,
+      select {
+        padding: 11px 10px;
+        font-size: 14px;
+      }
+      .scene {
+        margin-bottom: 30px;
+      }
+      .hero {
+        transform: rotateX(0);
+      }
+      .hero:before {
+        transform: translate3d(0, 9px, -24px) scaleX(0.97);
+      }
+      .hero:after {
+        transform: translate3d(0, 17px, -48px) scaleX(0.94);
+      }
+    }
+    @media (max-width: 400px) {
+      .sheets {
+        right: 26px;
+        top: 36px;
+        width: 40px;
+        height: 52px;
+      }
+      .hero small {
+        padding-right: 56px;
+      }
+      h2 {
+        max-width: calc(100% - 55px);
+        font-size: 27px;
+      }
+      #reason {
+        max-width: 100%;
+      }
+      main > .row select {
+        flex-basis: 100%;
+      }
+      #edit {
+        width: 100%;
+      }
+    }
+    @media (prefers-reduced-motion: reduce), (pointer: coarse) {
+      .hero {
+        transition: none;
+        transform: rotateX(0);
+      }
+    }
+    [hidden] {
+      display: none !important;
+    }
+    body {
+      background: linear-gradient(165deg, #f9fbff, #eef2f9 65%, #f5f8fc);
+      min-height: 100vh;
+    }
+    :root {
+      --blue: #304dce;
+    }
+    header {
+      padding: 17px 0;
+      justify-content: flex-start;
+      gap: 22px;
+    }
+    header small {
+      padding-left: 22px;
+      border-left: 1px solid var(--edge);
+    }
+    header .tools {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    button,
+    select {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 10px 14px;
+      transition:
+        background 0.15s,
+        border-color 0.15s;
+    }
+    button:hover {
+      border-color: #7188d2;
+      color: var(--blue);
+      background: #f6f8ff;
+    }
+    #edit:hover,
+    #run:hover {
+      color: white;
+    }
+    button svg,
+    .filter svg,
+    .sheets svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex: none;
+    }
+    #guide {
+      background: transparent;
+      border: 0;
+      color: #475a77;
+      font-size: 14px;
+    }
+    #guide:hover {
+      color: var(--blue);
+    }
+    .lead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin: 32px 0 26px;
+    }
+    h1 {
+      font-size: clamp(31px, 3.25vw, 45px);
+      margin: 0;
+      min-width: 0;
+      letter-spacing: -0.05em;
+      line-height: 1.14;
+    }
+    .picker {
+      display: flex;
+      flex: 0 0 344px;
+      gap: 5px;
+    }
+    .picker button {
+      padding: 10px;
+    }
+    select {
+      font-size: 14px;
+      color: #273965;
+    }
+    #editor,
+    dialog {
+      padding: 20px;
+      background: white;
+      border: 1px solid var(--edge);
+      border-radius: 16px;
+      color: var(--ink);
+    }
+    #editor {
+      margin-top: 18px;
+    }
+    #editor span {
+      font-size: 14px;
+      color: var(--sub);
+    }
+    #editor textarea {
+      resize: vertical;
+      min-height: 120px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #233665;
+      background: #f7f9ff;
+    }
+    dialog {
+      width: min(480px, 92%);
+      box-shadow: 0 12px 42px #16255140;
+      padding: 24px;
+    }
+    dialog::backdrop {
+      background: #09183875;
+    }
+    dialog b {
+      color: inherit;
+      font: inherit;
+      font-weight: 650;
+      padding: 0;
+      background: none;
+    }
+    ol {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    dialog p {
+      font-size: 14px;
+      color: var(--sub);
+    }
+    #status:not(:empty),
+    #error:not(:empty) {
+      background: white;
+      border: 1px solid var(--edge);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    #comparison {
+      padding: 14px 19px;
+      margin-bottom: 20px;
+      background: #e4ebff;
+      border: 1px solid #b9c9ff;
+      color: #223a86;
+      border-radius: 14px;
+    }
+    #change {
+      font-size: 15px;
+      margin: 3px 0 0;
+    }
+    #restore {
+      font-size: 14px;
+      color: #223a86;
+    }
+    .grid {
+      margin-top: 0;
+      gap: clamp(20px, 2.5vw, 32px);
+    }
+    .scene {
+      margin-bottom: 32px;
+    }
+    .hero {
+      background:
+        radial-gradient(ellipse at 90% 5%, #4057b8 0, transparent 65%),
+        linear-gradient(135deg, #1a305c, #0d1939);
+      border-radius: 20px;
+      padding: clamp(22px, 2.2vw, 32px);
+    }
+    .hero small {
+      letter-spacing: 0.11em;
+      font-size: 11px;
+      padding-right: 108px;
+      color: #cddbf9;
+    }
+    h2 {
+      margin: 15px 0 10px;
+      max-width: calc(100% - 104px);
+    }
+    #reason {
+      font-size: 15px;
+      line-height: 1.5;
+      max-width: calc(100% - 84px);
+      color: #f3f6ff;
+      text-wrap: pretty;
+    }
+    #ids {
+      margin-top: 19px;
+      gap: 10px;
+    }
+    #ids:before {
+      content: "Evidence";
+      text-transform: uppercase;
+    }
+    #ids button {
+      font-size: 13px;
+      min-height: 34px;
+      padding: 7px 12px;
+      border: 1px solid #ffffffc9;
+    }
+    #ids button:hover {
+      color: var(--ink);
+    }
+    .sheets {
+      width: 69px;
+      height: 83px;
+      right: 47px;
+      top: 42px;
+      transform: rotateX(51deg) rotateZ(31deg) rotateY(-5deg);
+    }
+    .sheets i {
+      border-radius: 10px;
+      background: linear-gradient(45deg, #4d66cf, #82a5ff);
+      box-shadow:
+        3px 5px 0 #152867,
+        6px 15px 18px #09183d78;
+    }
+    .sheets i:nth-child(2) {
+      background: linear-gradient(45deg, #91adff, #c1daff);
+      transform: translateZ(16px);
+    }
+    .sheets i:nth-child(3) {
+      background: #eef5ff;
+      transform: translateZ(32px);
+      box-shadow:
+        2px 4px 0 #91adef,
+        5px 10px 14px #10255760;
+    }
+    .sheets i:nth-child(3):before {
+      content: "";
+      position: absolute;
+      inset: 14% auto auto 15%;
+      width: 42%;
+      height: 8%;
+      background: #3652b4;
+      border-radius: 5px;
+    }
+    .sheets i:nth-child(3):after {
+      content: "";
+      position: absolute;
+      inset: 35% auto auto 15%;
+      width: 70%;
+      height: 6%;
+      background: #93aeeb;
+      border-radius: 4px;
+      box-shadow:
+        0 10px 0 #93aeeb,
+        0 20px 0 #93aeeb;
+    }
+    .sheets i:last-child {
+      transform: translateZ(54px) rotateZ(-31deg) rotateX(-54deg);
+      inset: auto -14px -11px auto;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--tone);
+      color: #1a2c4c;
+      border: 2px solid #243a77;
+      box-shadow: 0 3px 0 #233c77;
+    }
+    .sheets i:last-child:before,
+    .sheets i:last-child:after {
+      content: none;
+    }
+    .sheets svg {
+      width: 22px;
+      height: 22px;
+      stroke-width: 2.6;
+    }
+    #checks .check {
+      margin-top: 16px;
+      padding-top: 14px;
+      text-transform: none;
+    }
+    .check .row {
+      font-weight: 620;
+      font-size: 15px;
+    }
+    .check b {
+      font-size: 11px;
+    }
+    #passCount {
+      color: var(--sub);
+      font-size: 11px;
+    }
+    .sources {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px 8px;
+      align-items: center;
+      font-size: 14px;
+      margin-top: 6px;
+      color: var(--sub);
+    }
+    .sources span {
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+    .sources button,
+    .test,
+    #clear {
+      background: none;
+      border: 0;
+      color: #304db8;
+      font:
+        600 12px ui-monospace,
+        monospace;
+      padding: 5px 6px;
+      border-radius: 5px;
+      overflow-wrap: anywhere;
+    }
+    .sources button {
+      background: #eef2ff;
+    }
+    .sources button:hover,
+    .test:hover,
+    #clear:hover {
+      background: #dce5ff;
+    }
+    .api {
+      padding: 16px 20px;
+    }
+    pre {
+      background: #122449;
+      color: #f2f6ff;
+      border-radius: 12px;
+      padding: 16px;
+      line-height: 1.55;
+    }
+    .api button {
+      font-size: 13px;
+      padding: 8px 11px;
+    }
+    #copied {
+      font-size: 13px;
+      color: #25504d;
+    }
+    #copied:empty {
+      display: none;
+    }
+    .packet {
+      background: #fff;
+      border-radius: 18px;
+      padding: 20px;
+      border: 1px solid var(--edge);
+      box-shadow: 0 3px 10px #263f6a06;
+    }
+    #count {
+      font:
+        600 12px ui-monospace,
+        monospace;
+      padding: 4px 8px;
+      border-radius: 7px;
+      background: #e9eef9;
+      color: #3b4f75;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+    label {
+      font-size: 14px;
+      color: #344667;
+      font-weight: 550;
+    }
+    label input {
+      appearance: none;
+      position: relative;
+      width: 32px;
+      height: 19px;
+      background: #738298;
+      border-radius: 15px;
+      margin: 0 2px;
+    }
+    label input:checked {
+      background: #3253ce;
+    }
+    label input:before {
+      content: "";
+      width: 13px;
+      height: 13px;
+      display: block;
+      border-radius: 50%;
+      background: white;
+      position: absolute;
+      left: 3px;
+      top: 3px;
+    }
+    label input:checked:before {
+      left: 16px;
+    }
+    .filter {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: #f4f7fb;
+      border-radius: 10px;
+      padding: 0 12px;
+      margin: 16px 0;
+      border: 1px solid #d9e0ec;
+      color: #5c6e8a;
+    }
+    .filter:focus-within {
+      box-shadow: 0 0 0 2px #3856cd;
+    }
+    #search {
+      appearance: none;
+      min-height: 42px;
+      flex: 1;
+      min-width: 0;
+      border: none;
+      background: transparent;
+      outline: none;
+      padding: 11px 0;
+      font: inherit;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    #search::-webkit-search-cancel-button {
+      display: none;
+    }
+    #search::placeholder {
+      color: #596989;
+    }
+    #clear {
+      font-family: inherit;
+    }
+    #list {
+      max-height: clamp(420px, 59vh, 720px);
+      scrollbar-width: thin;
+      scrollbar-color: #afbdd2 transparent;
+    }
+    article {
+      padding: 13px 16px 15px;
+      border: 1px solid #dee4ef;
+      box-shadow: none;
+    }
+    article.hit {
+      background: linear-gradient(110deg, #f6f8ff, #fdfdff);
+      border-color: #b5c6ff;
+      box-shadow: inset 3px 0 #4863e0;
+    }
+    article:focus {
+      background: #eaf0ff;
+    }
+    article:last-child {
+      margin: 0;
+    }
+    article .row {
+      justify-content: flex-start;
+      gap: 7px 10px;
+    }
+    article small {
+      font-size: 10.5px;
+      max-width: 100%;
+      letter-spacing: 0.055em;
+    }
+    article code {
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+    article p {
+      font-size: 15px;
+      margin-top: 8px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+    }
+    article .meta {
+      font-size: 12px;
+      color: var(--sub);
+    }
+    article .test {
+      margin-left: auto;
+      font: 550 12px system-ui;
+      color: #4a5e7d;
+      white-space: nowrap;
+      border: 1px solid #dce4f4;
+      padding: 4px 8px;
+    }
+    article .test:disabled {
+      opacity: 0.6;
+      cursor: default;
+    }
+    #list .empty {
+      text-align: center;
+      color: var(--sub);
+      padding: 28px 8px;
+    }
+    footer {
+      margin-top: 18px;
+    }
+    @media (max-width: 1020px) {
+      .lead {
+        flex-direction: column;
+        align-items: stretch;
+        margin: 22px 0;
+      }
+      .picker {
+        flex: auto;
+      }
+      .sheets {
+        right: 27px;
+        top: 43px;
+        width: 52px;
+        height: 66px;
+      }
+      h2,
+      .hero small,
+      #reason {
+        max-width: calc(100% - 74px);
+        padding-right: 0;
+      }
+      .packet {
+        padding: 15px;
+      }
+      .sheets i:last-child {
+        width: 30px;
+        height: 30px;
+      }
+    }
+    @media (max-width: 760px) {
+      #list {
+        max-height: none;
+      }
+      .lead {
+        gap: 15px;
+        margin: 22px 0;
+      }
+      .picker {
+        width: 100%;
+      }
+      .grid {
+        gap: 7px;
+      }
+      .scene {
+        margin-bottom: 27px;
+      }
+      .hero {
+        padding: 22px;
+      }
+      header .tools {
+        gap: 4px;
+      }
+      header {
+        gap: 10px;
+      }
+      #guide {
+        padding: 8px;
+      }
+      .picker button {
+        padding: 9px;
+      }
+      .picker select {
+        font-size: 14px;
+        padding: 9px 6px;
+      }
+      #search,
+      #editor textarea {
+        font-size: 16px;
+      }
+      #edit {
+        width: auto;
+      }
+      article .test {
+        padding: 7px 8px;
+      }
+    }
+    @media (max-width: 540px) {
+      #guide span {
+        display: none;
+      }
+      strong {
+        font-size: 19px;
+      }
+      header {
+        padding: 14px 0;
+      }
+      #edit {
+        padding: 8px;
+        gap: 5px;
+        font-size: 13px;
+      }
+      .packet > .row {
+        gap: 8px;
+      }
+      .packet {
+        padding: 14px;
+      }
+      .packet h3 {
+        font-size: 16px;
+      }
+      .packet label {
+        font-size: 13px;
+      }
+      .hero small {
+        font-size: 10px;
+      }
+      .filter {
+        padding: 0 8px;
+        gap: 6px;
+      }
+      .filter svg {
+        width: 15px;
+      }
+      article {
+        padding: 12px;
+      }
+      h2 {
+        font-size: clamp(26px, 7vw, 32px);
+      }
+      #reason {
+        font-size: 14px;
+      }
+      #ids {
+        gap: 7px;
+      }
+      #ids button {
+        font-size: 12px;
+        padding: 7px 9px;
+      }
+    }
+    @media (max-width: 369px) {
+      header strong:before {
+        display: none;
+      }
+      .hero {
+        padding: 17px;
+      }
+      .sheets {
+        width: 43px;
+        height: 54px;
+        right: 22px;
+      }
+      .sheets i:last-child {
+        width: 25px;
+        height: 25px;
+      }
+      .hero small,
+      h2,
+      #reason {
+        max-width: calc(100% - 59px);
+      }
+      .picker button {
+        padding: 6px;
+      }
+      .picker select {
+        font-size: 13px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition: none !important;
+      }
+    }
+    .picker button {
+      min-width: 38px;
+    }
+    @media (max-width: 400px) {
+      #ids:before {
+        font-size: 10px;
+      }
+      .picker button {
+        min-width: 32px;
+      }
+      .sources button {
+        padding: 7px;
+      }
+    }
+    @media (forced-colors: active) {
+      label input {
+        appearance: auto;
+      }
+      .scene {
+        perspective: none;
+      }
+    }
+    @media (hover: hover) and (pointer: fine) {
+      article.secondary:not(:hover):not(:focus-within) .test {
+        opacity: 0;
+      }
+      article.secondary:hover .test,
+      article.secondary:focus-within .test {
+        opacity: 1;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <strong>Context War</strong>
+      <small>Campus placement office</small>
+      <div class="tools">
+        <button id="guide" aria-label="How it works">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M9 9a3 3 0 1 1 4.6 2.55Q12 12.4 12 14m0 2v.4" /></svg
+          ><span>How it works</span>
+        </button>
+        <button id="edit" aria-controls="editor" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18" /></svg
+          >Edit JSON
+        </button>
+      </div>
+    </header>
+    <dialog aria-labelledby="guideTitle">
+      <div class="row">
+        <h3 id="guideTitle">How it works</h3>
+        <button id="close">Close</button>
+      </div>
+      <ol>
+        <li>Choose a packet or use <b>Edit JSON</b> to run your own synthetic case.</li>
+        <li>Compare each rule with the reported value. Select a document ID to read its source.</li>
+        <li>
+          Select <b>Test without</b> to temporarily omit a document. The API reruns on the remaining
+          packet. Restore the original at any time.
+        </li>
+      </ol>
+      <p>
+        A final policy takes priority over a draft. Corrections replace the affected facts. A proven
+        failure settles the case. Missing facts or unresolved conflicts otherwise require review.
+      </p>
+      <p>
+        The parser recognizes specific wording. Check unusual phrases manually and use synthetic data
+        only.
+      </p>
+    </dialog>
+    <div id="editor" hidden>
+      <div class="row">
+        <h3>Request JSON</h3>
+        <span>Use synthetic records only</span>
+      </div>
+      <textarea aria-label="Request JSON" spellcheck="false"></textarea>
+      <div class="row">
+        <button id="reset">Reset sample</button><button id="run">Run packet →</button>
+      </div>
+    </div>
+    <p role="alert" id="error"></p>
+    <div class="lead">
+      <h1 id="question">Review a placement case</h1>
+      <div class="picker">
+        <select aria-label="Case packet"></select>
+        <button id="prev" aria-label="Previous sample" title="Previous sample">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
+        </button>
+        <button id="next" aria-label="Next sample" title="Next sample">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+        </button>
+      </div>
+    </div>
+    <div id="status" role="status"></div>
+    <div class="row" id="comparison" hidden>
+      <div>
+        <small>What if?</small>
+        <p id="change" role="status"></p>
+      </div>
+      <button id="restore">Restore packet</button>
+    </div>
+    <div class="grid" id="output" hidden>
+      <aside>
+        <div class="scene">
+          <section class="hero">
+            <div class="sheets" aria-hidden="true">
+              <i></i><i></i><i></i
+              ><i
+                ><svg viewBox="0 0 24 24"><path id="stamp" /></svg
+              ></i>
+            </div>
+            <small id="number"></small>
+            <h2 id="decision" aria-live="polite"></h2>
+            <p id="reason"></p>
+            <div id="ids"></div>
+          </section>
+        </div>
+        <section class="rules">
+          <div class="row">
+            <h3>Rule checks</h3>
+            <small id="passCount"></small>
+          </div>
+          <div id="checks"></div>
+        </section>
+        <section class="api">
+          <details>
+            <summary>API response</summary>
+            <pre tabindex="0"></pre>
+            <div class="row">
+              <button id="copy">Copy JSON</button><button id="download">Save case</button>
+            </div>
+            <p role="status" id="copied"></p>
+          </details>
+        </section>
+      </aside>
+      <div class="packet">
+        <div class="row">
+          <h3>Documents <span id="count" aria-live="polite"></span></h3>
+          <label><input id="only" aria-controls="list" type="checkbox" /> Evidence only</label>
+        </div>
+        <div class="filter">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10" cy="10" r="6.5" />
+            <path d="m15 15 6 6" />
+          </svg>
+          <input
+            id="search"
+            aria-controls="list"
+            type="search"
+            placeholder="Find an ID, phrase or source"
+            aria-label="Search documents"
+            autocomplete="off"
+          />
+          <button id="clear" hidden>Clear</button>
+        </div>
+        <div id="list" role="region" aria-label="Packet documents" tabindex="0"></div>
+      </div>
+    </div>
+    <footer>Synthetic cases · Deterministic rules · Review unfamiliar wording manually</footer>
+  </main>
+  <script>
+    const $ = (s) => document.querySelector(s),
+      add = (el, tag, t) => {
+        const c = document.createElement(tag);
+        c.textContent = t;
+        el.append(c);
+        return c;
+      };
+    const scene = $(".scene"),
+      hero = $(".hero");
+    const tilt = matchMedia(
+      "(hover:hover) and (pointer:fine) and (min-width:761px) and (prefers-reduced-motion:no-preference)",
+    );
+    function resetDepth() {
+      hero.style.removeProperty("--rx");
+      hero.style.removeProperty("--ry");
+    }
+    scene.addEventListener("pointermove", (event) => {
+      if (!tilt.matches || event.pointerType !== "mouse" || hero.matches(":focus-within")) return;
+      const bounds = scene.getBoundingClientRect();
+      hero.style.setProperty("--rx", (0.5 - (event.clientY - bounds.top) / bounds.height) * 5 + "deg");
+      hero.style.setProperty("--ry", ((event.clientX - bounds.left) / bounds.width - 0.5) * 6 + "deg");
+    });
+    scene.addEventListener("pointerleave", resetDepth);
+    scene.addEventListener("focusin", resetDepth);
+    tilt.addEventListener("change", resetDepth);
+
+    const names = [
+      "01A   /   Original record",
+      "01B   /   One fact changed",
+      "02   /   Equal authority",
+      "03   /   Official correction",
+      "04   /   Missing record",
+      "05   /   Branch and attendance",
+      "06   /   Similar names",
+    ];
+    const picker = $("select"),
+      editor = $("#editor"),
+      textarea = $("textarea");
+    names.forEach((n, i) => (add(picker, "option", n).value = i));
+    const custom = add(picker, "option", "Custom packet");
+    custom.value = "custom";
+    custom.hidden = true;
+    custom.disabled = true;
+
+    function sample(i) {
+      const d = {
+        "P-04": "Vega final policy: minimum CGPA 7.0 and zero active backlogs",
+        "N-13": "Draft policy: CGPA 8.5",
+        "R-17": "Registrar · Mira CGPA " + (i === 1 ? "6.9" : "7.2"),
+        "M-02": "WhatsApp: Everyone qualifies!",
+      };
+      if (i !== 4) d["R-22"] = "Exam office · Mira has zero active backlogs";
+      if (i === 2) d["R-23"] = "Registrar · Mira CGPA 6.9";
+      if (i === 3) d["C-12"] = "Official correction · Mira CGPA corrected from 7.2 to 6.9";
+      let question = "Does Mira qualify for Vega?";
+      if (i === 5) {
+        question = "Does Nisha qualify for Altair?";
+        d["P-04"] = "Altair final policy: eligible branches CSE or ECE, attendance at least 85%.";
+        d["R-17"] = "Nisha · Branch ECE, attendance 85%.";
+        d["R-22"] = "Academic register: attendance 85%.";
+        d["N-13"] = "Altair draft policy: attendance above 90%.";
+      }
+      if (i === 6) {
+        question = "Does Arin qualify for Cirrus?";
+        d["P-04"] = "Cirrus final policy: minimum CGPA 7.0 and no active backlogs.";
+        d["R-17"] = "Registrar: Arin has CGPA 7.4.";
+        d["R-22"] = "Exam cell: Arina has zero active backlogs.";
+        d["N-13"] = "Cirrus Labs final policy: minimum CGPA 8.0.";
+      }
+      const notices = [
+        "Lending desk open until 7 pm on Fridays.",
+        "Interviews moved to Seminar Hall B.",
+        "Collect identity cards from reception.",
+        "Workshop registration opens on Monday.",
+        "The evening shuttle departs from Gate 2.",
+        "Guest lecture on product design moved online.",
+        "Seating charts are posted outside each room.",
+        "Career fair volunteers meet at the main entrance.",
+        "The robotics club is recruiting mentors.",
+        "Practice rooms are available for group discussions.",
+        "Return borrowed lab coats to the equipment desk.",
+        "The aptitude workshop starts at 10 am.",
+        "New books available in the business library.",
+        "The mock interview roster is on the student portal.",
+        "Photography club meets after lunch.",
+        "The west gate closes early on Saturday.",
+        "Collect sports passes at the athletics desk.",
+        "Practice tests are available on the portal.",
+        "Bring a printed copy of your résumé.",
+        "Water stations are available in each building.",
+        "Visitors should use the east parking lot.",
+        "Alumni panel moved to the auditorium.",
+        "Student council nominations are open.",
+        "Graduation photos will be taken next week.",
+        "The reading room is closed for maintenance.",
+        "Room allocations will be announced by email.",
+      ];
+      for (let n = 0; Object.keys(d).length < 30; n++) d["B-" + (30 + n)] = notices[n];
+      return {
+        case_id: names[i].split(" ")[0],
+        question,
+        documents: Object.entries(d).map(([id, text]) => ({ id, text })),
+      };
+    }
+    const labelFor = {
+      eligible: "Eligible",
+      ineligible: "Ineligible",
+      insufficient_info: "Insufficient info",
+    };
+    const metricNames = {
+      cgpa: "CGPA",
+      backlogs: "Active backlogs",
+      attendance: "Attendance",
+      branch: "Branch",
+      batch: "Graduation year",
+      "manual review": "Other condition",
+    };
+    const metric = (k) => metricNames[k] || k.charAt(0).toUpperCase() + k.slice(1);
+    const symbols = { ">=": "≥", "<=": "≤", "=": "=", in: "in" };
+    const idFor = (d) => d.id ?? d.doc_id ?? d.docId ?? d.document_id ?? d.documentId;
+    const arrayKey = (d) => ["documents", "docs", "packet", "context"].find((k) => Object.hasOwn(d, k));
+    const checkIds = (c) => [...c.requirements, ...c.observations].flatMap((e) => e.ids);
+    const showValue = (k, v) =>
+      k === "branch"
+        ? v
+            .split(",")
+            .map((t) => t.toUpperCase())
+            .join(" / ")
+        : v + (["attendance", "10th", "12th"].includes(k) ? "%" : "");
+    const unique = (ids) => Array.from(new Set(ids));
+    let lastSample = 0,
+      seq = 0,
+      pending = null,
+      current = null,
+      original = null,
+      rows = [];
+    function goToSource(key) {
+      let card = Array.from(document.querySelectorAll("#list article")).find(
+        (el) => el.dataset.key === key,
+      );
+      if (!card) {
+        $("#search").value = "";
+        if (!current.a.evidence.includes(key)) $("#only").checked = false;
+        render();
+        card = Array.from(document.querySelectorAll("#list article")).find(
+          (el) => el.dataset.key === key,
+        );
+      }
+      if (card) {
+        card.focus({ preventScroll: true });
+        card.scrollIntoView({ block: "nearest" });
+      }
+    }
+    function cite(container, id) {
+      const chip = add(container, "button", id);
+      chip.setAttribute("aria-label", "Show document " + id);
+      chip.onclick = () => goToSource(id);
+    }
+    function sourceLine(parent, label, ids) {
+      const wrap = add(parent, "div", "");
+      wrap.className = "sources";
+      add(wrap, "span", label);
+      unique(ids)
+        .sort((a, b) => Number(current.a.evidence.includes(b)) - Number(current.a.evidence.includes(a)))
+        .forEach((id) => cite(wrap, id));
+    }
+    function ruleChecks({ checks }) {
+      const container = $("#checks");
+      container.replaceChildren();
+      $("#passCount").textContent = checks.length
+        ? checks.filter((c) => c.result === "Pass").length + " of " + checks.length + " passed"
+        : "";
+      if (!checks.length) add(container, "p", "No usable placement rule was found.");
+      for (const c of checks) {
+        const el = add(container, "div", "");
+        el.className = "check";
+        const heading = add(el, "div", metric(c.metric));
+        heading.className = "row";
+        add(heading, "b", c.result).className = c.result.toLowerCase();
+        for (const r of c.requirements) {
+          const words = r.operator
+            ? "Required " + (symbols[r.operator] || r.operator) + " " + showValue(c.metric, r.value)
+            : "Manual review needed";
+          sourceLine(el, words, r.ids);
+        }
+        for (const fact of c.observations)
+          sourceLine(el, "Recorded " + showValue(c.metric, fact.value), fact.ids);
+        if (c.result === "Missing") sourceLine(el, "No matching record", []);
+      }
+    }
+    function explanation(a, b) {
+      if (b.basis === "no_policy")
+        return "No usable policy was found. The ID below is a packet reference only.";
+      if (b.basis === "proof_limit") return "The full proof needs more than five documents.";
+      if (a.decision === "eligible")
+        return b.checks.length === 1
+          ? "The recorded value meets the requirement."
+          : b.checks.length === 2
+            ? "Both requirements are met."
+            : "All " + b.checks.length + " recognized requirements are met.";
+      const matches = b.checks.filter(
+        (c) => c.result !== "Pass" && a.evidence.every((id) => checkIds(c).includes(id)),
+      );
+      const check = matches.find((c) => c.result === "Fail") || matches[0];
+      if (!check) return "Check the available sources before deciding.";
+      const key = metric(check.metric),
+        rule = check.requirements[0];
+      if (check.result === "Missing")
+        return "Missing evidence for " + (key === "CGPA" ? key : key.toLowerCase()) + ".";
+      if (check.result === "Conflict")
+        return (
+          "Two equally authoritative records disagree on " +
+          (key === "CGPA" ? key : key.toLowerCase()) +
+          "."
+        );
+      if (check.result === "Review")
+        return rule.operator
+          ? "The policies disagree on " + key + "."
+          : "This policy needs manual review.";
+      const number = showValue(check.metric, check.observations[0].value),
+        limit = showValue(check.metric, rule.value);
+      if (rule.operator === "in")
+        return "The recorded branch, " + number + ", is outside the eligible list.";
+      return (
+        (key === "Active backlogs"
+          ? number + " active backlog" + (number === "1" ? "" : "s") + " on record"
+          : key + " is " + number) +
+        ". The policy requires " +
+        ({ ">=": "at least ", "<=": "at most ", ">": "more than ", "<": "less than ", "=": "" }[
+          rule.operator
+        ] || "") +
+        limit +
+        "."
+      );
+    }
+    function render() {
+      const filter = $("#search").value.trim().toLowerCase();
+      $("#clear").hidden = !filter;
+      const list = $("#list");
+      list.replaceChildren();
+      const shown = rows.filter(
+        (r) => (!$("#only").checked || r.hit) && (!filter || r.index.includes(filter)),
+      );
+      $("#count").textContent =
+        shown.length === rows.length ? rows.length : shown.length + " / " + rows.length;
+      if (!shown.length) {
+        const no = add(list, "div", "No documents match these filters. ");
+        no.className = "empty";
+        add(no, "button", "Show all").onclick = () => {
+          $("#search").value = "";
+          $("#only").checked = false;
+          render();
+          $("#search").focus();
+        };
+      }
+      for (const { id, t, label, hit, meta } of shown) {
+        const card = add(list, "article", ""),
+          head = add(card, "div", "");
+        card.dataset.key = id;
+        card.tabIndex = -1;
+        head.className = "row";
+        if (hit) card.className = "hit";
+        add(head, "code", id);
+        add(head, "small", (hit ? "✓ Cited · " : "") + label);
+        if (!current.omitted && rows.length > 1) {
+          // Keep low-priority actions discoverable on hover and keyboard focus.
+          if (
+            [
+              "No supported facts",
+              "Outside question scope",
+              "Draft or inactive",
+              "Informal source",
+            ].includes(label)
+          )
+            card.classList.add("secondary");
+          const test = add(head, "button", "Test without");
+          test.className = "test";
+          test.setAttribute("aria-label", "Test without " + id);
+          test.onclick = () => omit(id);
+        }
+        if (meta) add(card, "p", meta).className = "meta";
+        add(card, "p", t);
+      }
+      list.scrollTop = 0;
+    }
+    function display(state) {
+      current = state;
+      const { data, a, b, omitted } = state;
+      const docs = data[arrayKey(data)];
+      $("#number").textContent =
+        "Case " +
+        (data.case_id ?? data.caseId ?? data.id) +
+        " / " +
+        (omitted ? "Simulation" : "Decision");
+      $("#question").textContent = data.question ?? data.query ?? data.prompt;
+      $("#decision").textContent = labelFor[a.decision];
+      $("#decision").style.color = {
+        eligible: "#b7ffb1",
+        ineligible: "#ffb9a4",
+        insufficient_info: "#ffe29b",
+      }[a.decision];
+      hero.style.setProperty("--tone", $("#decision").style.color);
+      $("#stamp").setAttribute(
+        "d",
+        {
+          eligible: "m5 12 5 5 9-10",
+          ineligible: "M6 6l12 12M18 6 6 18",
+          insufficient_info: "M12 5v9m0 4v1",
+        }[a.decision],
+      );
+      $("#reason").textContent = explanation(a, b);
+      $("pre").textContent = JSON.stringify(a, null, 2);
+      $("#copied").textContent = "";
+      $("#ids").replaceChildren();
+      a.evidence.forEach((id) => cite($("#ids"), id));
+      ruleChecks(b);
+      rows = docs.map((d) => {
+        const id = idFor(d),
+          t = d.text ?? d.content ?? d.body ?? d.message,
+          label = b.labels[id],
+          hit = a.evidence.includes(id);
+        const meta = [
+          d.title,
+          d.type,
+          d.source,
+          d.status,
+          d.student ?? d.student_name,
+          d.drive ?? d.company,
+        ]
+          .filter(Boolean)
+          .join(" · ");
+        return { id, t, label, hit, meta, index: [id, t, label, meta].join(" ").toLowerCase() };
+      });
+      $("#comparison").hidden = !omitted;
+      if (omitted)
+        $("#change").textContent =
+          "Without " +
+          omitted +
+          " · " +
+          labelFor[original.a.decision] +
+          " → " +
+          labelFor[a.decision] +
+          ". Citations: " +
+          original.a.evidence.length +
+          " → " +
+          a.evidence.length +
+          ".";
+      $("#search").value = "";
+      render();
+      $("#output").hidden = false;
+    }
+    function edit(open) {
+      editor.hidden = !open;
+      $("#edit").setAttribute("aria-expanded", String(open));
+      if (open) textarea.focus();
+    }
+    async function run(input, omitted = null) {
+      const ticket = ++seq;
+      if (pending) pending.abort();
+      const controller = (pending = new AbortController());
+      const timer = setTimeout(() => controller.abort(), 30000);
+      $("#error").textContent = "";
+      $("#output").hidden = true;
+      $("#comparison").hidden = true;
+      $("#status").textContent = "Checking the packet…";
+      $("#edit").disabled = true;
+      try {
+        const data = JSON.parse(input);
+        async function post(path) {
+          const r = await fetch("/api/" + path, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: input,
+            signal: controller.signal,
+          });
+          if (!r.headers.get("content-type")?.includes("application/json"))
+            throw Error("The server could not process this packet. Check the size and try again.");
+          const obj = await r.json();
+          if (!r.ok) throw Error(obj.error || "Unable to evaluate the packet.");
+          return obj;
+        }
+        const [a, b] = await Promise.all([post("context-war"), post("explain")]);
+        if (ticket !== seq) return;
+        const result = { data, a, b, omitted };
+        if (!omitted) original = result;
+        display(result);
+        if (omitted) {
+          $("#restore").focus({ preventScroll: true });
+          $("#comparison").scrollIntoView({ block: "nearest" });
+        }
+      } catch (e) {
+        if (ticket !== seq) return;
+        if (omitted && original) display(original);
+        $("#error").textContent = e.name === "AbortError" ? "Request timed out. Try again." : e.message;
+        if (!omitted) {
+          current = null;
+          edit(true);
+        }
+      } finally {
+        clearTimeout(timer);
+        if (ticket === seq) {
+          $("#status").textContent = "";
+          $("#edit").disabled = false;
+        }
+      }
+    }
+    function omit(id) {
+      if (!original) return;
+      original.previousFilter = { query: $("#search").value, only: $("#only").checked };
+      const key = arrayKey(original.data);
+      const data = { ...original.data, [key]: original.data[key].filter((d) => idFor(d) !== id) };
+      edit(false);
+      run(JSON.stringify(data), id);
+    }
+    function restore() {
+      const omitted = current.omitted;
+      display(original);
+      if (original.previousFilter) {
+        $("#search").value = original.previousFilter.query;
+        $("#only").checked = original.previousFilter.only;
+        render();
+      }
+      goToSource(omitted);
+    }
+    function load(index) {
+      lastSample = (index + names.length) % names.length;
+      picker.value = String(lastSample);
+      textarea.value = JSON.stringify(sample(lastSample), null, 2);
+      edit(false);
+      run(textarea.value);
+    }
+    picker.onchange = () => load(+picker.value);
+    $("#prev").onclick = () => load(lastSample - 1);
+    $("#next").onclick = () => load(lastSample + 1);
+    $("#restore").onclick = restore;
+    $("#reset").onclick = () => load(lastSample);
+    $("#run").onclick = () => {
+      picker.value = "custom";
+      edit(false);
+      run(textarea.value);
+    };
+    $("#only").onchange = render;
+    $("#search").oninput = render;
+    $("#clear").onclick = () => {
+      $("#search").value = "";
+      render();
+      $("#search").focus();
+    };
+    $("#edit").onclick = () => {
+      if (current?.omitted) display(original);
+      edit(editor.hidden);
+    };
+    $("#guide").onclick = () => $("dialog").showModal();
+    $("#close").onclick = () => $("dialog").close();
+    $("#copy").onclick = async () => {
+      const text = $("pre").textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        $("#copied").textContent = "Response copied.";
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents($("pre"));
+        const selection = getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        $("#copied").textContent = "Response selected. Use your device’s Copy command.";
+      }
+    };
+    $("#download").onclick = () => {
+      const url = URL.createObjectURL(
+        new Blob([JSON.stringify(current.data, null, 2)], { type: "application/json" }),
+      );
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "context-war-case.json";
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    };
+    load(0);
+  </script>
+</html>

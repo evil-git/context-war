@@ -1,0 +1,3321 @@
+[
+  {
+    "label": "Inclusive cutoff, transcript 7.35",
+    "packet": {
+      "case_id": "field-01",
+      "question": "Does Reva Das qualify for Moss?",
+      "documents": [
+        {
+          "id": "MS9",
+          "text": "Moss final placement policy: CGPA of at least 7.35."
+        },
+        {
+          "id": "desk-01-08",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-01-03",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "G04",
+          "text": "Registrar transcript: Reva Das has CGPA 7.35."
+        },
+        {
+          "id": "desk-01-04",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "M6",
+          "text": "Student group message: Everyone gets rounded up to the next tenth."
+        },
+        {
+          "id": "desk-01-19",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-01-11",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-01-06",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-01-09",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-01-07",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-01-00",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-01-02",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "X2",
+          "text": "Moss draft policy: minimum CGPA 7.0."
+        },
+        {
+          "id": "desk-01-21",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-01-23",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-01-16",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-01-15",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-01-24",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-01-20",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-01-12",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-01-18",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-01-10",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-01-13",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-01-25",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-01-17",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-01-01",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-01-22",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-01-05",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-01-14",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "eligible",
+      "evidence": [
+        [
+          "MS9",
+          "G04"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Inclusive cutoff, transcript 7.349",
+    "packet": {
+      "case_id": "field-02",
+      "question": "Does Reva Das qualify for Moss?",
+      "documents": [
+        {
+          "id": "MS9",
+          "text": "Moss final placement policy: CGPA of at least 7.35."
+        },
+        {
+          "id": "desk-01-08",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-01-03",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "G04",
+          "text": "Registrar transcript: Reva Das has CGPA 7.349."
+        },
+        {
+          "id": "desk-01-04",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "M6",
+          "text": "Student group message: Everyone gets rounded up to the next tenth."
+        },
+        {
+          "id": "desk-01-19",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-01-11",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-01-06",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-01-09",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-01-07",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-01-00",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-01-02",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "X2",
+          "text": "Moss draft policy: minimum CGPA 7.0."
+        },
+        {
+          "id": "desk-01-21",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-01-23",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-01-16",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-01-15",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-01-24",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-01-20",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-01-12",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-01-18",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-01-10",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-01-13",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-01-25",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-01-17",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-01-01",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-01-22",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-01-05",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-01-14",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "ineligible",
+      "evidence": [
+        [
+          "MS9",
+          "G04"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Backlog correction to 0",
+    "packet": {
+      "case_id": "field-03",
+      "question": "Is Ajay eligible for Nimbus?",
+      "documents": [
+        {
+          "id": "desk-03-24",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-03-15",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "XC",
+          "text": "Official correction to K34. Ajay's active backlogs: 0."
+        },
+        {
+          "id": "T12",
+          "text": "Unofficial report: all exam records were waived."
+        },
+        {
+          "id": "desk-03-20",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-03-16",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "desk-03-10",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-03-03",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-03-01",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-03-07",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-03-11",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-03-04",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "K34",
+          "text": "Exam cell entry for Ajay. Active backlogs: 2."
+        },
+        {
+          "id": "desk-03-19",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-03-06",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-03-23",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-03-17",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-03-14",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "N01",
+          "text": "Final eligibility criteria: zero active backlogs."
+        },
+        {
+          "id": "desk-03-02",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-03-08",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-03-09",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-03-21",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-03-00",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-03-13",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-03-12",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-03-05",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-03-25",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-03-22",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-03-18",
+          "text": "The placement desk opens at noon on Fridays."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "eligible",
+      "evidence": [
+        [
+          "N01",
+          "XC"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Backlog correction to 1",
+    "packet": {
+      "case_id": "field-04",
+      "question": "Is Ajay eligible for Nimbus?",
+      "documents": [
+        {
+          "id": "desk-03-24",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-03-15",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "XC",
+          "text": "Official correction to K34. Ajay's active backlogs: 1."
+        },
+        {
+          "id": "T12",
+          "text": "Unofficial report: all exam records were waived."
+        },
+        {
+          "id": "desk-03-20",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-03-16",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "desk-03-10",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-03-03",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-03-01",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-03-07",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-03-11",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-03-04",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "K34",
+          "text": "Exam cell entry for Ajay. Active backlogs: 2."
+        },
+        {
+          "id": "desk-03-19",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-03-06",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-03-23",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-03-17",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-03-14",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "N01",
+          "text": "Final eligibility criteria: zero active backlogs."
+        },
+        {
+          "id": "desk-03-02",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-03-08",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-03-09",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-03-21",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-03-00",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-03-13",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-03-12",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-03-05",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-03-25",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-03-22",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-03-18",
+          "text": "The placement desk opens at noon on Fridays."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "ineligible",
+      "evidence": [
+        [
+          "N01",
+          "XC"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "A single certificate supplies both passing facts",
+    "packet": {
+      "case_id": "field-05",
+      "question": "Can Paz apply to Summit?",
+      "documents": [
+        {
+          "id": "desk-05-08",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-05-11",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-05-16",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-05-20",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-05-24",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-05-05",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-05-03",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-05-18",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "T2",
+          "text": "CGPA: 7.1."
+        },
+        {
+          "id": "desk-05-12",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-05-02",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-05-00",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-05-09",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-05-01",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-05-07",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-05-15",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "U11",
+          "text": "WhatsApp: CGPA cutoff moved to 8."
+        },
+        {
+          "id": "desk-05-17",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-05-21",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-05-13",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-05-04",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "H3",
+          "text": "Attendance: 84%."
+        },
+        {
+          "id": "desk-05-06",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "desk-05-23",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "C8",
+          "text": "Paz — Attendance: 84% | CGPA: 7.1."
+        },
+        {
+          "id": "desk-05-14",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "desk-05-22",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "S410",
+          "text": "Summit final policy: attendance ≥ 80% and CGPA ≥ 7.0."
+        },
+        {
+          "id": "desk-05-10",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-05-19",
+          "text": "Submit comments about the placement fair through the survey."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "eligible",
+      "evidence": [
+        [
+          "S410",
+          "C8"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Same rank attendance conflict",
+    "packet": {
+      "case_id": "field-06",
+      "question": "Does Jin qualify for Helix?",
+      "documents": [
+        {
+          "id": "desk-06-25",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-06-05",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-06-16",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-06-08",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "M1",
+          "text": "Student message: I am certain it was 76%."
+        },
+        {
+          "id": "desk-06-14",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-06-23",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-06-18",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-06-13",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-06-21",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-06-22",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "AR1",
+          "text": "Verified academic record: attendance 74%."
+        },
+        {
+          "id": "desk-06-15",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "desk-06-03",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-06-20",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "AR2",
+          "text": "Verified academic record: attendance 76%."
+        },
+        {
+          "id": "desk-06-12",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-06-11",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-06-17",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-06-10",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-06-09",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-06-01",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-06-04",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-06-07",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-06-00",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-06-24",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-06-06",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "F4",
+          "text": "Helix final rules: minimum attendance 75%."
+        },
+        {
+          "id": "desk-06-02",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-06-19",
+          "text": "The west entrance has step-free access."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "insufficient_info",
+      "evidence": [
+        [
+          "F4",
+          "AR1",
+          "AR2"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Branch restriction, ECE",
+    "packet": {
+      "case_id": "field-07",
+      "question": "Does Dia qualify for Silk?",
+      "documents": [
+        {
+          "id": "desk-07-03",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-07-07",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-07-16",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-07-24",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-07-17",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "G7",
+          "text": "CGPA 9.3."
+        },
+        {
+          "id": "desk-07-12",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "Z1",
+          "text": "Silk final policy. Eligible branches: CSE, ECE."
+        },
+        {
+          "id": "desk-07-18",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-07-15",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-07-22",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-07-11",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-07-05",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-07-04",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-07-14",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-07-08",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-07-09",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-07-02",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-07-19",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-07-23",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-07-13",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "desk-07-25",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-07-06",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "OLD",
+          "text": "Silk draft policy: eligible branches CSE, Civil."
+        },
+        {
+          "id": "desk-07-00",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-07-20",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-07-01",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "T9",
+          "text": "Dia's registrar record. Branch: ECE."
+        },
+        {
+          "id": "desk-07-10",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "desk-07-21",
+          "text": "Presentation templates are on the intranet."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "eligible",
+      "evidence": [
+        [
+          "Z1",
+          "T9"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Branch restriction, Civil",
+    "packet": {
+      "case_id": "field-08",
+      "question": "Does Dia qualify for Silk?",
+      "documents": [
+        {
+          "id": "desk-07-03",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-07-07",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-07-16",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-07-24",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-07-17",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "G7",
+          "text": "CGPA 9.3."
+        },
+        {
+          "id": "desk-07-12",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "Z1",
+          "text": "Silk final policy. Eligible branches: CSE, ECE."
+        },
+        {
+          "id": "desk-07-18",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-07-15",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-07-22",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-07-11",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-07-05",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-07-04",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-07-14",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-07-08",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-07-09",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-07-02",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-07-19",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-07-23",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-07-13",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "desk-07-25",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-07-06",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "OLD",
+          "text": "Silk draft policy: eligible branches CSE, Civil."
+        },
+        {
+          "id": "desk-07-00",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-07-20",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-07-01",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "T9",
+          "text": "Dia's registrar record. Branch: Civil."
+        },
+        {
+          "id": "desk-07-10",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "desk-07-21",
+          "text": "Presentation templates are on the intranet."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "ineligible",
+      "evidence": [
+        [
+          "Z1",
+          "T9"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Graduation year 2027",
+    "packet": {
+      "case_id": "field-09",
+      "question": "Is Karim eligible for Redwood?",
+      "documents": [
+        {
+          "id": "desk-09-17",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-09-08",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-09-05",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "K3",
+          "text": "Registrar certificate for Karim. Graduation year: 2027."
+        },
+        {
+          "id": "desk-09-19",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-09-03",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-09-13",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-09-23",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-09-09",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-09-16",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-09-20",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-09-10",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-09-24",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-09-02",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-09-01",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-09-22",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-09-00",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-09-07",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-09-14",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-09-18",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-09-15",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-09-25",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-09-11",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "M8",
+          "text": "Karim's attendance is 98%."
+        },
+        {
+          "id": "desk-09-21",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "NS",
+          "text": "Proposed policy: graduation year 2028."
+        },
+        {
+          "id": "desk-09-06",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-09-12",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-09-04",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "FY",
+          "text": "Final policy for Redwood: graduation year 2027 only."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "eligible",
+      "evidence": [
+        [
+          "FY",
+          "K3"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Graduation year 2028",
+    "packet": {
+      "case_id": "field-10",
+      "question": "Is Karim eligible for Redwood?",
+      "documents": [
+        {
+          "id": "desk-09-17",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-09-08",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-09-05",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "K3",
+          "text": "Registrar certificate for Karim. Graduation year: 2028."
+        },
+        {
+          "id": "desk-09-19",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-09-03",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-09-13",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-09-23",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-09-09",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-09-16",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-09-20",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-09-10",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-09-24",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-09-02",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-09-01",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-09-22",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-09-00",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-09-07",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-09-14",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-09-18",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-09-15",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-09-25",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-09-11",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "M8",
+          "text": "Karim's attendance is 98%."
+        },
+        {
+          "id": "desk-09-21",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "NS",
+          "text": "Proposed policy: graduation year 2028."
+        },
+        {
+          "id": "desk-09-06",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-09-12",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-09-04",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "FY",
+          "text": "Final policy for Redwood: graduation year 2027 only."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "ineligible",
+      "evidence": [
+        [
+          "FY",
+          "K3"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Missing transcript with self-reported grade",
+    "packet": {
+      "case_id": "field-11",
+      "question": "Does Pari qualify for Tidal?",
+      "documents": [
+        {
+          "id": "desk-11-13",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-11-08",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-11-00",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "FT",
+          "text": "Tidal final policy requires CGPA ≥ 7.2 and no active backlogs."
+        },
+        {
+          "id": "desk-11-16",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-11-22",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-11-14",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-11-06",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-11-05",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-11-03",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "Q9",
+          "text": "Student message: I have a CGPA of 8.1."
+        },
+        {
+          "id": "A6",
+          "text": "Official exam notation: no active backlogs."
+        },
+        {
+          "id": "desk-11-02",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-11-23",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-11-25",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-11-24",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-11-17",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-11-10",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-11-07",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "desk-11-11",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-11-01",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-11-04",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "A7",
+          "text": "Transcript delivery is pending."
+        },
+        {
+          "id": "desk-11-12",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-11-19",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-11-21",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-11-18",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-11-09",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "desk-11-15",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-11-20",
+          "text": "The printer in Lab B is back in service."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "insufficient_info",
+      "evidence": [
+        [
+          "FT"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Two final notices disagree",
+    "packet": {
+      "case_id": "field-12",
+      "question": "Is Lin eligible for Mica?",
+      "documents": [
+        {
+          "id": "desk-12-11",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-12-20",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-12-23",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-12-04",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-12-06",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-12-18",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-12-14",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-12-02",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-12-15",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-12-24",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-12-12",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-12-21",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-12-10",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "desk-12-16",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-12-13",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-12-09",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-12-00",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-12-19",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "G2",
+          "text": "Official transcript: Lin's CGPA is 7.5."
+        },
+        {
+          "id": "desk-12-08",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "F6",
+          "text": "Mica final policy: minimum CGPA 7.25."
+        },
+        {
+          "id": "desk-12-05",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-12-03",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-12-01",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-12-22",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-12-07",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-12-25",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "V2",
+          "text": "Mica draft policy: minimum CGPA 7.0."
+        },
+        {
+          "id": "F9",
+          "text": "Mica final policy: minimum CGPA 7.75."
+        },
+        {
+          "id": "desk-12-17",
+          "text": "The sign-in kiosk has been repaired."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "insufficient_info",
+      "evidence": [
+        [
+          "F6",
+          "F9"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Unrelated candidate with a shared surname",
+    "packet": {
+      "case_id": "field-13",
+      "question": "Does Kavya Shah qualify for Aquila?",
+      "documents": [
+        {
+          "id": "desk-13-24",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "C5",
+          "text": "Registrar: Kavya Shah has CGPA 8.5."
+        },
+        {
+          "id": "desk-13-00",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "desk-13-13",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-13-10",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-13-21",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "desk-13-03",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-13-01",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "H1",
+          "text": "Kavya Shah booked a practice slot."
+        },
+        {
+          "id": "desk-13-22",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-13-04",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-13-07",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "C4",
+          "text": "Verified exam register: Kavita Shah has zero active backlogs."
+        },
+        {
+          "id": "desk-13-11",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-13-25",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-13-02",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-13-14",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-13-20",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-13-17",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "QA",
+          "text": "Aquila final placement policy: zero active backlogs."
+        },
+        {
+          "id": "desk-13-16",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-13-18",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-13-19",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-13-12",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-13-23",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-13-05",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-13-06",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-13-15",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-13-08",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-13-09",
+          "text": "The orientation talk is available for replay."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "insufficient_info",
+      "evidence": [
+        [
+          "QA"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Corrections of equal priority",
+    "packet": {
+      "case_id": "field-14",
+      "question": "Can Musa apply to Beacon?",
+      "documents": [
+        {
+          "id": "desk-14-01",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-14-04",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-14-03",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-14-08",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "desk-14-11",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-14-23",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-14-19",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-14-10",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-14-22",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-14-25",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-14-06",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-14-16",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "desk-14-09",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-14-05",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "A24",
+          "text": "Registrar correction: CGPA 7.50."
+        },
+        {
+          "id": "desk-14-07",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-14-17",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-14-00",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-14-21",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "A1",
+          "text": "Transcript for Musa. CGPA 7.2."
+        },
+        {
+          "id": "desk-14-18",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-14-15",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-14-13",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-14-20",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "A25",
+          "text": "Registrar correction: CGPA 7.51."
+        },
+        {
+          "id": "desk-14-02",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-14-14",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-14-12",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "X8",
+          "text": "Beacon final policy: CGPA must exceed 7.5."
+        },
+        {
+          "id": "desk-14-24",
+          "text": "The football team is recruiting volunteers."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "insufficient_info",
+      "evidence": [
+        [
+          "X8",
+          "A24",
+          "A25"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "One failure independent of conflicting records",
+    "packet": {
+      "case_id": "field-15",
+      "question": "Does Zara qualify for Harbor?",
+      "documents": [
+        {
+          "id": "desk-15-09",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-15-00",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-15-25",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-15-08",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-15-05",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-15-11",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-15-23",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-15-13",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-15-12",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "B8",
+          "text": "Exam register: active backlogs 1."
+        },
+        {
+          "id": "desk-15-19",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-15-04",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-15-16",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "L4",
+          "text": "Official transcript: Zara's CGPA is 7.19."
+        },
+        {
+          "id": "desk-15-03",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-15-15",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-15-20",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-15-21",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "desk-15-07",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-15-14",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "PR",
+          "text": "Harbor final policy: minimum CGPA 7.2 and no active backlogs."
+        },
+        {
+          "id": "desk-15-18",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-15-01",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-15-17",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-15-22",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "B7",
+          "text": "Exam register: active backlogs 0."
+        },
+        {
+          "id": "desk-15-24",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-15-10",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-15-02",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "desk-15-06",
+          "text": "Interviews are scheduled in local time."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "ineligible",
+      "evidence": [
+        [
+          "PR",
+          "L4"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Two independently decisive failures",
+    "packet": {
+      "case_id": "field-16",
+      "question": "Does Noel qualify for Quartz?",
+      "documents": [
+        {
+          "id": "Q7",
+          "text": "Quartz final criteria: attendance >= 85% and CGPA >= 7.8."
+        },
+        {
+          "id": "desk-16-24",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-16-00",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-16-25",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-16-16",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "R56",
+          "text": "Registrar transcript for Noel. CGPA: 7.1."
+        },
+        {
+          "id": "desk-16-14",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-16-13",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-16-06",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-16-08",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-16-19",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-16-17",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-16-04",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-16-09",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-16-21",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-16-05",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-16-12",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-16-10",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-16-15",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-16-23",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-16-22",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "N5",
+          "text": "Student message: either criterion can be waived."
+        },
+        {
+          "id": "desk-16-20",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-16-07",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-16-18",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-16-11",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-16-02",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "R42",
+          "text": "Attendance report for Noel. Attendance: 84.9%."
+        },
+        {
+          "id": "desk-16-03",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-16-01",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "ineligible",
+      "evidence": [
+        [
+          "Q7",
+          "R56"
+        ],
+        [
+          "Q7",
+          "R42"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Field correction preserves the other record value",
+    "packet": {
+      "case_id": "field-17",
+      "question": "Is Sia eligible for Elm?",
+      "documents": [
+        {
+          "id": "desk-17-04",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-17-02",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-17-15",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-17-07",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-17-20",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-17-24",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-17-08",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-17-22",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-17-11",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-17-18",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-17-16",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-17-06",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-17-19",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "B7",
+          "text": "Academic record for Sia. Attendance 81%, CGPA 6.9."
+        },
+        {
+          "id": "desk-17-12",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-17-17",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-17-25",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "desk-17-00",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "ELM",
+          "text": "Elm final policy: attendance at least 80%, minimum CGPA 7."
+        },
+        {
+          "id": "desk-17-05",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "UP",
+          "text": "Official correction to the CGPA only. CGPA: 7.1."
+        },
+        {
+          "id": "desk-17-26",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-17-10",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-17-14",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-17-01",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "desk-17-21",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-17-23",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-17-09",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-17-13",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-17-03",
+          "text": "New campus maps are available near the lift."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "eligible",
+      "evidence": [
+        [
+          "ELM",
+          "B7",
+          "UP"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Unrelated drive with overlapping company name",
+    "packet": {
+      "case_id": "field-18",
+      "question": "Does Rohan qualify for Arc Bay?",
+      "documents": [
+        {
+          "id": "AB4",
+          "text": "Arc Bay final policy: CGPA of at least 7.4."
+        },
+        {
+          "id": "desk-18-11",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-18-13",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-18-06",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "desk-18-00",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-18-12",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-18-04",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-18-20",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-18-19",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-18-10",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-18-15",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-18-25",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-18-08",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-18-14",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-18-01",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-18-05",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-18-24",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-18-02",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-18-22",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-18-09",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "desk-18-17",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-18-16",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "V5",
+          "text": "Verified transcript: Rohan's CGPA is 7.41."
+        },
+        {
+          "id": "desk-18-07",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "H1",
+          "text": "Student message: all Arc Bay applicants need 9."
+        },
+        {
+          "id": "desk-18-18",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-18-21",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-18-23",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-18-03",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "ARC",
+          "text": "Arc final policy: CGPA of at least 8.2."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "eligible",
+      "evidence": [
+        [
+          "AB4",
+          "V5"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Passing fact from another drive cannot replace the target rule",
+    "packet": {
+      "case_id": "field-19",
+      "question": "Can Ana apply to Haven?",
+      "documents": [
+        {
+          "id": "desk-19-21",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "V3",
+          "text": "Official transcript: CGPA 8.05.",
+          "student": "Anaya"
+        },
+        {
+          "id": "desk-19-13",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-19-07",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-19-05",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-19-02",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "desk-19-16",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-19-09",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-19-08",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-19-19",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-19-24",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-19-14",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-19-23",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-19-20",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-19-25",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-19-00",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-19-15",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-19-17",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-19-11",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-19-10",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "HVR",
+          "text": "Final eligibility rules: minimum CGPA 7.0.",
+          "company": "Haven Ridge"
+        },
+        {
+          "id": "desk-19-06",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-19-03",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "V2",
+          "text": "Official transcript: CGPA 7.95.",
+          "student": "Ana"
+        },
+        {
+          "id": "HV",
+          "text": "Final eligibility rules: minimum CGPA 8.0.",
+          "company": "Haven"
+        },
+        {
+          "id": "desk-19-18",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-19-04",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-19-22",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-19-12",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-19-01",
+          "text": "The debate final takes place in the auditorium."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "ineligible",
+      "evidence": [
+        [
+          "HV",
+          "V2"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Missing class branch",
+    "packet": {
+      "case_id": "field-20",
+      "question": "Does Oliver qualify for Oak?",
+      "documents": [
+        {
+          "id": "desk-20-08",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-20-17",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-20-25",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-20-23",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-20-04",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-20-01",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-20-13",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-20-10",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-20-24",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "DA",
+          "text": "Draft policy: any branch with CGPA 7."
+        },
+        {
+          "id": "desk-20-11",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-20-00",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-20-18",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "OA",
+          "text": "Oak final policy. Eligible branches: ECE, CSE. Minimum CGPA: 7.0."
+        },
+        {
+          "id": "desk-20-09",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-20-14",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-20-03",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-20-02",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "ED",
+          "text": "The branch is still awaiting confirmation."
+        },
+        {
+          "id": "desk-20-20",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-20-16",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-20-12",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-20-07",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-20-15",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "GN",
+          "text": "Oliver's CGPA is 7.0."
+        },
+        {
+          "id": "desk-20-19",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-20-21",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-20-22",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-20-05",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-20-06",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "insufficient_info",
+      "evidence": [
+        [
+          "OA"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Official evidence contradicts student message",
+    "packet": {
+      "case_id": "field-21",
+      "question": "Is Yara eligible for Loft?",
+      "documents": [
+        {
+          "id": "desk-21-08",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "desk-21-14",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-21-12",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-21-21",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-21-00",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-21-05",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-21-19",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-21-22",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-21-06",
+          "text": "Practice interviews are booked through the careers desk."
+        },
+        {
+          "id": "desk-21-11",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-21-23",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-21-02",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "desk-21-10",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "L8",
+          "text": "Final policy: active backlogs must be zero."
+        },
+        {
+          "id": "desk-21-18",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-21-17",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-21-24",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-21-15",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-21-03",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-21-20",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-21-13",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "D41",
+          "text": "Yara has cleared two past papers."
+        },
+        {
+          "id": "desk-21-01",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-21-09",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-21-04",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "D40",
+          "text": "Student message: the office confirmed I have no backlogs."
+        },
+        {
+          "id": "desk-21-07",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-21-16",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-21-25",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "D37",
+          "text": "Exam cell — Yara has one active backlog."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "ineligible",
+      "evidence": [
+        [
+          "L8",
+          "D37"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "Draft-only requirement removed",
+    "packet": {
+      "case_id": "field-22",
+      "question": "Does Lila qualify for Robin?",
+      "documents": [
+        {
+          "id": "desk-22-17",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-22-07",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-22-22",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "F12",
+          "text": "Robin final eligibility policy: CGPA 7.5 or higher."
+        },
+        {
+          "id": "desk-22-08",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "desk-22-21",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-22-09",
+          "text": "Presentation templates are on the intranet."
+        },
+        {
+          "id": "R5",
+          "text": "Robin draft eligibility policy: CGPA 8.0 and attendance 90%."
+        },
+        {
+          "id": "desk-22-16",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-22-20",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-22-05",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "Z14",
+          "text": "Confirmed attendance 65%."
+        },
+        {
+          "id": "desk-22-13",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-22-02",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-22-24",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-22-03",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-22-15",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-22-14",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-22-00",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-22-06",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-22-18",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "desk-22-04",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-22-23",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-22-12",
+          "text": "The hostel dining rota is available at reception."
+        },
+        {
+          "id": "desk-22-10",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-22-19",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-22-01",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-22-25",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-22-11",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "G11",
+          "text": "Registrar transcript. Lila's CGPA is 7.6."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "eligible",
+      "evidence": [
+        [
+          "F12",
+          "G11"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "At most one active backlog",
+    "packet": {
+      "case_id": "field-23",
+      "question": "Does Vik qualify for Tide?",
+      "documents": [
+        {
+          "id": "desk-23-26",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-23-13",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-23-05",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "desk-23-00",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "desk-23-16",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-23-04",
+          "text": "Reserve study rooms online."
+        },
+        {
+          "id": "desk-23-25",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-23-14",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-23-19",
+          "text": "Photocopies cost two credits per page."
+        },
+        {
+          "id": "desk-23-11",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "A81",
+          "text": "Student message: my second paper will be cleared next week."
+        },
+        {
+          "id": "desk-23-23",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-23-08",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-23-03",
+          "text": "Lost property is held at the security office."
+        },
+        {
+          "id": "desk-23-17",
+          "text": "The football team is recruiting volunteers."
+        },
+        {
+          "id": "desk-23-24",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "desk-23-07",
+          "text": "Room bookings close at 5 pm."
+        },
+        {
+          "id": "desk-23-20",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-23-01",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-23-12",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-23-21",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-23-09",
+          "text": "The main car park has 120 marked spaces."
+        },
+        {
+          "id": "Z10",
+          "text": "Tide final rules allow at most one active backlog."
+        },
+        {
+          "id": "desk-23-06",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-23-15",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-23-22",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-23-02",
+          "text": "The sign-in kiosk has been repaired."
+        },
+        {
+          "id": "desk-23-10",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-23-18",
+          "text": "Collect folders from the interview room."
+        },
+        {
+          "id": "A80",
+          "text": "Vik has two active backlogs."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "ineligible",
+      "evidence": [
+        [
+          "Z10",
+          "A80"
+        ]
+      ]
+    }
+  },
+  {
+    "label": "A missing attendance record remains missing",
+    "packet": {
+      "case_id": "field-24",
+      "question": "Can Bea apply to Relay?",
+      "documents": [
+        {
+          "id": "desk-24-06",
+          "text": "A public speaking workshop will run next month."
+        },
+        {
+          "id": "desk-24-15",
+          "text": "ID cards are needed at reception."
+        },
+        {
+          "id": "desk-24-12",
+          "text": "Seminar attendees can collect lunch tokens after the talk."
+        },
+        {
+          "id": "B19",
+          "text": "Student message: my attendance is 94%."
+        },
+        {
+          "id": "desk-24-05",
+          "text": "The lab notice concerns maintenance on Wednesday."
+        },
+        {
+          "id": "desk-24-17",
+          "text": "The orientation talk is available for replay."
+        },
+        {
+          "id": "desk-24-18",
+          "text": "The west entrance has step-free access."
+        },
+        {
+          "id": "desk-24-23",
+          "text": "Interviews are scheduled in local time."
+        },
+        {
+          "id": "desk-24-24",
+          "text": "The debate final takes place in the auditorium."
+        },
+        {
+          "id": "desk-24-04",
+          "text": "A spare projector is available in Lecture Theatre B."
+        },
+        {
+          "id": "desk-24-07",
+          "text": "The coding society meets every other Thursday."
+        },
+        {
+          "id": "desk-24-21",
+          "text": "The printer in Lab B is back in service."
+        },
+        {
+          "id": "desk-24-20",
+          "text": "Lunch service ends at 2 pm."
+        },
+        {
+          "id": "RLY",
+          "text": "Relay final placement policy: attendance at least 80% and no active backlogs."
+        },
+        {
+          "id": "desk-24-08",
+          "text": "Bring a laptop for the mock assessment."
+        },
+        {
+          "id": "desk-24-16",
+          "text": "New campus maps are available near the lift."
+        },
+        {
+          "id": "desk-24-14",
+          "text": "Lab seating is assigned in pairs."
+        },
+        {
+          "id": "desk-24-01",
+          "text": "The alumni mentoring panel is in Hall D."
+        },
+        {
+          "id": "desk-24-09",
+          "text": "The library has extended its loan period."
+        },
+        {
+          "id": "desk-24-13",
+          "text": "A revised timetable for campus buses is on the notice board."
+        },
+        {
+          "id": "desk-24-25",
+          "text": "The campus tour starts at Gate 4."
+        },
+        {
+          "id": "desk-24-03",
+          "text": "The careers office has moved to the second floor."
+        },
+        {
+          "id": "desk-24-10",
+          "text": "Join the careers newsletter for workshop updates."
+        },
+        {
+          "id": "desk-24-22",
+          "text": "Submit comments about the placement fair through the survey."
+        },
+        {
+          "id": "desk-24-00",
+          "text": "The placement desk opens at noon on Fridays."
+        },
+        {
+          "id": "desk-24-19",
+          "text": "Report technical problems to the help desk."
+        },
+        {
+          "id": "B99",
+          "text": "Official exam report. Bea has no active backlogs."
+        },
+        {
+          "id": "B11",
+          "text": "Attendance review pending."
+        },
+        {
+          "id": "desk-24-02",
+          "text": "The east gate is closed for repairs."
+        },
+        {
+          "id": "desk-24-11",
+          "text": "Reserve study rooms online."
+        }
+      ]
+    },
+    "expected": {
+      "decision": "insufficient_info",
+      "evidence": [
+        [
+          "RLY"
+        ]
+      ]
+    }
+  }
+]

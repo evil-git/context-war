@@ -1,0 +1,8 @@
+I PB|Rules: minimum attendance 85%|Attendance 90%|Official correction: attendance changed from 90% to 84%
+E PA|Policy: no active backlogs|Exam cell: all backlogs cleared
+U P|Final rules: no live backlogs|Dev has not cleared all backlogs
+I PA|Vega drive policy: CGPA 7.21|CGPA 7.20999|Orion drive policy: CGPA 6.2
+E PAB|Final policy: at least 70% attendance and CGPA 8|Attendance: 70%|CGPA 8.0|Candidate: Tara, CGPA 4
+U PAB|Policy: CGPA 7|Official correction: CGPA 8|Official correction: CGPA 6
+I PA|Final policy: no active backlogs|Dev has 2 live backlogs|WhatsApp: no backlogs
+E PA|Policy: CGPA 7 or higher|Dev CGPA 7.25|Draft: CGPA 9
